@@ -15,6 +15,9 @@ AGENTS = {
     "perf": {"num": "04", "icon": "📈", "name": "Performance Analyst", "color": "#D97706", "soft": "#FEF4E6"},
 }
 
+# OPSFORGE_CHAPTER_ART: chapter visual shared with GitHub README and LinkedIn asset
+st.image("https://raw.githubusercontent.com/sghatge/digital-marketing-ai-agents/main/assets/linkedin/03-prompt-to-journey.svg", use_container_width=True, caption="OPSFORGE chapter visual · independent portfolio prototype")
+
 st.markdown("""
 <style>
 .block-container {max-width: 1240px; padding-top: 1.6rem; padding-bottom: 3rem;}
