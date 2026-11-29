@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="digital marketing ai agents bespoke project visual">
+<img src="assets/linkedin/03-prompt-to-journey.svg" width="720" alt="digital marketing ai agents bespoke project visual — OPSFORGE LinkedIn showcase">
+
+<img src="assets/linkedin/09-four-marketing-agents.svg" width="720" alt="Additional OPSFORGE LinkedIn showcase visual 1">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · DIGITAL MARKETING AI AGENTS**
 
